@@ -67,7 +67,19 @@ export default function App() {
                     evento en la tabla.
                 </Text>
 
-                
+                {/* Contador dinámico - RETO 2 */}
+
+                <Text
+                    style={[
+                        estilos.counterBox,
+                        contador > 10
+                            ? estilos.contadorSuperado
+                            : null
+                    ]}
+                >
+                    {contador}
+                </Text>
+
                 {/* Botón disparador de eventos */}
 
                 <TouchableOpacity
@@ -268,6 +280,10 @@ const estilos = StyleSheet.create({
         flex: 1.5,
     },
 
-   
+    // RETO 2
+
+    contadorSuperado: {
+        color: "#e74c3c",
+    },
 
 });
