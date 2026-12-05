@@ -148,3 +148,126 @@ export default function App() {
     );
 }
 
+// ESTILOS DE LA APLICACIÓN
+
+const estilos = StyleSheet.create({
+
+    body: {
+        flex: 1,
+        backgroundColor: "#f4f7f6",
+        justifyContent: "center",
+        alignItems: "center",
+        padding: 20,
+    },
+
+    container: {
+        backgroundColor: "#ffffff",
+        width: "100%",
+        maxWidth: 500,
+        padding: 25,
+        borderRadius: 12,
+        elevation: 5,
+        shadowColor: "#000000",
+        shadowOffset: {
+            width: 0,
+            height: 4
+        },
+        shadowOpacity: 0.1,
+        shadowRadius: 8,
+    },
+
+    titulo: {
+        fontSize: 24,
+        fontWeight: "bold",
+        color: "#2c3e50",
+        textAlign: "center",
+        marginBottom: 15,
+    },
+
+    descripcion: {
+        fontSize: 14,
+        color: "#666666",
+        textAlign: "center",
+        lineHeight: 21,
+    },
+
+    counterBox: {
+        fontSize: 50,
+        fontWeight: "bold",
+        color: "#3498db",
+        textAlign: "center",
+        marginVertical: 25,
+    },
+
+    btnClick: {
+        backgroundColor: "#2ecc71",
+        paddingVertical: 14,
+        paddingHorizontal: 25,
+        borderRadius: 6,
+        alignSelf: "center",
+        elevation: 3,
+    },
+
+    btnText: {
+        color: "#ffffff",
+        fontSize: 16,
+        fontWeight: "bold",
+        textAlign: "center",
+    },
+
+    tableContainer: {
+        marginTop: 30,
+        borderWidth: 1,
+        borderColor: "#e0e0e0",
+        borderRadius: 5,
+        overflow: "hidden",
+    },
+
+    tableHeader: {
+        flexDirection: "row",
+        backgroundColor: "#f8f9fa",
+        borderBottomWidth: 1,
+        borderBottomColor: "#e0e0e0",
+    },
+
+    tableBody: {
+        maxHeight: 170,
+    },
+
+    tr: {
+        flexDirection: "row",
+        borderBottomWidth: 1,
+        borderBottomColor: "#e0e0e0",
+        backgroundColor: "#ffffff",
+    },
+
+    trEven: {
+        backgroundColor: "#fafafa",
+    },
+
+    th: {
+        color: "#7f8c8d",
+        fontWeight: "600",
+        fontSize: 14,
+        padding: 10,
+        textAlign: "center",
+    },
+
+    td: {
+        color: "#333333",
+        fontSize: 14,
+        padding: 10,
+        textAlign: "center",
+    },
+
+    cellNumero: {
+        flex: 1,
+    },
+
+    cellHora: {
+        flex: 1.5,
+    },
+
+   
+
+});
