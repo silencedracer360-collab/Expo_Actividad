@@ -24,6 +24,37 @@ export default function App() {
 
     const [registros, setRegistros] = useState<Registro[]>([]);
 
-    
+    // Función para incrementar el contador
+
+    const incrementarContador = () => {
+
+        const nuevoContador = contador + 1;
+
+        const hora = new Date().toLocaleTimeString("es-CO", {
+            hour: "2-digit",
+            minute: "2-digit",
+            second: "2-digit",
+            hour12: false
+        });
+
+        const nuevoRegistro = {
+            id: nuevoContador,
+            numero: nuevoContador,
+            hora: hora
+        };
+
+        setContador(nuevoContador);
+
+        setRegistros(anteriores => [
+            nuevoRegistro,
+            ...anteriores
+        ]);
+    };
+
+    return (
+
+        
+
+    );
 }
 
