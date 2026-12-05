@@ -53,7 +53,97 @@ export default function App() {
 
     return (
 
-        
+        <View style={estilos.body}>
+
+            <View style={estilos.container}>
+
+                <Text style={estilos.titulo}>
+                    Interactividad con React Native
+                </Text>
+
+                <Text style={estilos.descripcion}>
+                    Haz clic en el botón para incrementar el
+                    contador y registrar la hora exacta del
+                    evento en la tabla.
+                </Text>
+
+                
+                {/* Botón disparador de eventos */}
+
+                <TouchableOpacity
+                    style={estilos.btnClick}
+                    onPress={incrementarContador}
+                >
+                    <Text style={estilos.btnText}>
+                        ¡Haz Clic Aquí!
+                    </Text>
+                </TouchableOpacity>
+
+                {/* Tabla de registros */}
+
+                <View style={estilos.tableContainer}>
+
+                    {/* Cabecera de la tabla */}
+
+                    <View style={estilos.tableHeader}>
+
+                        <Text style={[
+                            estilos.th,
+                            estilos.cellNumero
+                        ]}>
+                            N° Clic
+                        </Text>
+
+                        <Text style={[
+                            estilos.th,
+                            estilos.cellHora
+                        ]}>
+                            Hora
+                        </Text>
+
+                    </View>
+
+                    {/* Cuerpo de la tabla con scroll */}
+
+                    <ScrollView style={estilos.tableBody}>
+
+                        {registros.map((item, index) => (
+
+                            <View
+                                key={item.id}
+                                style={[
+                                    estilos.tr,
+                                    index % 2 === 0
+                                        ? estilos.trEven
+                                        : null
+                                ]}
+                            >
+
+                                <Text style={[
+                                    estilos.td,
+                                    estilos.cellNumero
+                                ]}>
+                                    {item.numero}
+                                </Text>
+
+                                <Text style={[
+                                    estilos.td,
+                                    estilos.cellHora
+                                ]}>
+                                    {item.hora}
+                                </Text>
+
+                            </View>
+
+                        ))}
+
+                    </ScrollView>
+
+                </View>
+
+            </View>
+
+        </View>
 
     );
 }
