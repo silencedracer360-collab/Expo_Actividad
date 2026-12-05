@@ -18,6 +18,12 @@ interface Registro {
 
 export default function App() {
 
+    // Estados de la aplicación
+
+    const [contador, setContador] = useState(0);
+
+    const [registros, setRegistros] = useState<Registro[]>([]);
+
     
 }
 
