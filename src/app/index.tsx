@@ -8,5 +8,16 @@ import {
     StyleSheet
 } from "react-native";
 
+// Estructura de cada registro
 
+interface Registro {
+    id: number;
+    numero: number;
+    hora: string;
+}
+
+export default function App() {
+
+    
+}
 
